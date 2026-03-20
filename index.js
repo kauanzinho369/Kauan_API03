@@ -5,6 +5,11 @@ app.get('/oi' , (req, res) => {
     res.json({message:"oi"})
 })
 
-app.listen(3000, () =>{
+app.listen(3000, () => {
     console.log("O Servidor Ests Rodando Na Porta 3000")
+
+
+})
+    app.get('/bruno' , (req, res) => {
+    res.json({message:"67"})
 })
