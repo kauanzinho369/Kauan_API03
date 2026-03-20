@@ -10,6 +10,8 @@ app.listen(3000, () => {
 
 
 })
-    app.get('/bruno' , (req, res) => {
+
+//Bruno
+app.get('/bruno' , (req, res) => {
     res.json({message:"67"})
 })
